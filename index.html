@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PaDeNa Game UA - Join Server</title>
 
-  <meta http-equiv="refresh" content="1; url=steam://connect/89.105.236.63:27115">
+  <meta http-equiv="refresh" content="1; url=steam://connect/89.105.236.63:27131">
 
   <style>
     body {
@@ -21,7 +21,7 @@
     }
 
     .box {
-      max-width: 680px;
+      max-width: 760px;
       padding: 32px;
       background: #111827;
       border-radius: 20px;
@@ -51,6 +51,18 @@
       font-size: 18px;
     }
 
+    .btn2 {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 14px 22px;
+      border-radius: 12px;
+      background: #3b82f6;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 16px;
+    }
+
     .ip {
       margin-top: 22px;
       padding: 12px;
@@ -60,26 +72,49 @@
       color: #93c5fd;
       user-select: all;
     }
+
+    .small {
+      margin-top: 14px;
+      font-size: 14px;
+      color: #9ca3af;
+    }
   </style>
 </head>
 <body>
   <div class="box">
     <h1>🎮 PaDeNa Game UA</h1>
-    <p>Підключення до Insurgency: Sandstorm COOP PvE MIX сервера.</p>
-    <p>Якщо Steam не відкрився автоматично — натисни кнопку нижче.</p>
 
-    <a class="btn" href="steam://connect/89.105.236.63:27115">
-      🟢 JOIN SERVER
+    <p>
+      Підключення до Insurgency: Sandstorm COOP PvE MIX сервера.
+    </p>
+
+    <p>
+      Якщо Steam не відкрився автоматично — натисни зелену кнопку.
+    </p>
+
+    <a class="btn" href="steam://connect/89.105.236.63:27131">
+      🟢 JOIN SERVER VIA STEAM
+    </a>
+
+    <br>
+
+    <a class="btn2" href="steam://rungameid/581320">
+      🎮 OPEN INSURGENCY: SANDSTORM
     </a>
 
     <div class="ip">
-      89.105.236.63:27115
+      Direct IP: 89.105.236.63:27115<br>
+      Steam Query: 89.105.236.63:27131
     </div>
+
+    <p class="small">
+      Якщо Steam показує помилку — відкрий гру вручну і зайди через Direct IP: 89.105.236.63:27115
+    </p>
   </div>
 
   <script>
     setTimeout(function () {
-      window.location.href = "steam://connect/89.105.236.63:27115";
+      window.location.href = "steam://connect/89.105.236.63:27131";
     }, 800);
   </script>
 </body>
